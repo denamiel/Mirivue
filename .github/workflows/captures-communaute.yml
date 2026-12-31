@@ -26,7 +26,7 @@ jobs:
           dnf -y install dnf5-plugins xorg-x11-server-Xvfb xorg-x11-xauth xdotool xwd ImageMagick dbus-daemon shadow-utils python3-pillow adwaita-icon-theme glibc-langpack-fr
           if [[ "$EDITION" == kde ]]; then
             dnf -y copr enable pdenams/Mirivue-kde
-            dnf -y install mirivue-kde-1.2.1 breeze breeze-icon-theme plasma-integration
+            dnf -y install mirivue-kde-1.2.1 plasma-breeze plasma-breeze-qt6 breeze-icon-theme plasma-integration
             rpm -q mirivue-kde
             test "$(rpm -q --qf '%{VERSION}' mirivue-kde)" = 1.2.1
           else
