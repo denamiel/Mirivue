@@ -15,6 +15,22 @@ Mirivue complète les outils du bureau : navigation simultanée, recherche, aper
 | [**Installer Mirivue KDE →**](KDE.md) | [**Installer Mirivue GNOME →**](GNOME.md) |
 | [Code source et documentation](https://github.com/denamiel/Mirivue-kde) | [Code source et documentation](https://github.com/denamiel/Mirivue-gnome) |
 
+## Captures d’écran / Screenshots
+
+### Mirivue KDE
+
+| Clair / Light | Sombre / Dark |
+| --- | --- |
+| [![Mirivue KDE, thème clair](captures/kde-light.png)](captures/kde-light.png) | [![Mirivue KDE, thème sombre](captures/kde-dark.png)](captures/kde-dark.png) |
+
+### Mirivue GNOME
+
+| Clair / Light | Sombre / Dark |
+| --- | --- |
+| [![Mirivue GNOME, thème clair](captures/gnome-light.png)](captures/gnome-light.png) | [![Mirivue GNOME, thème sombre](captures/gnome-dark.png)](captures/gnome-dark.png) |
+
+Captures réelles des éditions stables KDE 1.2.1 et GNOME 1.0.8 sur Fedora 45, avec des fichiers de démonstration. Cliquez sur les images pour les agrandir. / Actual screenshots of the stable editions on Fedora 45, using demo files. Click to enlarge.
+
 ## Distributions prises en charge
 
 | Distribution | KDE | GNOME |
