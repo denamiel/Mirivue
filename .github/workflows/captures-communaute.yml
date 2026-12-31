@@ -1,0 +1,55 @@
+name: Captures authentiques de Mirivue Linux
+on:
+  push:
+    branches: [codex/captures-communaute]
+permissions:
+  contents: read
+jobs:
+  captures:
+    runs-on: ubuntu-latest
+    container: fedora:45
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: [kde, gnome]
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Installer la version stable signée et les composants graphiques natifs
+        shell: bash
+        env:
+          EDITION: ${{ matrix.edition }}
+        run: |
+          set -euxo pipefail
+          dnf -y install dnf5-plugins xorg-x11-server-Xvfb xorg-x11-xauth xdotool xwd ImageMagick dbus-daemon shadow-utils python3-pillow adwaita-icon-theme glibc-langpack-fr
+          if [[ "$EDITION" == kde ]]; then
+            dnf -y copr enable pdenams/Mirivue-kde
+            dnf -y install mirivue-kde-1.2.1 breeze breeze-icon-theme plasma-integration
+            rpm -q mirivue-kde
+            test "$(rpm -q --qf '%{VERSION}' mirivue-kde)" = 1.2.1
+          else
+            dnf -y copr enable pdenams/mirivue-gnome
+            dnf -y install mirivue-gnome-1.0.8
+            rpm -q mirivue-gnome
+            test "$(rpm -q --qf '%{VERSION}' mirivue-gnome)" = 1.0.8
+          fi
+          useradd -m demo
+          mkdir -p "$GITHUB_WORKSPACE/captures"
+          chown demo:demo "$GITHUB_WORKSPACE/captures"
+      - name: Capturer les deux thèmes de la version installée
+        shell: bash
+        env:
+          EDITION: ${{ matrix.edition }}
+        run: |
+          set -euxo pipefail
+          cp .github/scripts/capturer-linux.sh /tmp/capturer-linux.sh
+          chmod 755 /tmp/capturer-linux.sh
+          runuser -u demo -- env EDITION="$EDITION" OUTPUT="$GITHUB_WORKSPACE/captures" bash /tmp/capturer-linux.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: captures-mirivue-${{ matrix.edition }}
+          path: captures/
+          if-no-files-found: warn
