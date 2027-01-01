@@ -14,16 +14,18 @@
 
 ### Première installation
 
-Activez le [dépôt COPR stable](https://copr.fedorainfracloud.org/coprs/pdenams/Mirivue-kde/) (dépôt communautaire, distinct des dépôts officiels Fedora).
+Activez le [dépôt COPR stable commun](https://copr.fedorainfracloud.org/coprs/pdenams/applications/) (dépôt communautaire, distinct des dépôts officiels Fedora). Vérifiez la [clé et les instructions de migration](FEDORA.md).
 
 ```bash
-sudo dnf copr enable pdenams/Mirivue-kde
-sudo dnf install mirivue-kde
+sudo dnf5 copr enable pdenams/applications
+sudo dnf5 install mirivue-kde
 ```
 
 Lancez Mirivue KDE depuis le menu des applications ou avec `mirivue-kde`.
 
 ### Mise à jour
+
+Si vous utilisiez le [dépôt historique](https://copr.fedorainfracloud.org/coprs/pdenams/Mirivue-kde/), suivez le [guide Fedora](FEDORA.md) pour activer le dépôt commun. Gardez pour l'instant le dépôt historique et votre éventuel dépôt testing individuel activés. Aucune migration automatique de votre configuration n'est effectuée.
 
 ```bash
 sudo dnf upgrade --refresh mirivue-kde
