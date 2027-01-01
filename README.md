@@ -11,7 +11,7 @@ Mirivue complète les outils du bureau : navigation simultanée, recherche, aper
 | KDE Plasma | GNOME |
 | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/denamiel/Mirivue-kde/main/mirivue/icons/mirivue.svg" alt="Mirivue KDE" width="64"> | <img src="https://raw.githubusercontent.com/denamiel/Mirivue-gnome/main/icons/hicolor/scalable/apps/org.pdenams.Mirivue.Gtk4.svg" alt="Mirivue GNOME" width="64"> |
-| **Mirivue KDE** — Qt, KDE et KIO | **Mirivue GNOME** — GTK4, libadwaita et GIO |
+| **Mirivue KDE [1.3.0](https://github.com/denamiel/Mirivue-kde/releases/tag/v1.3.0)** — Qt, KDE et KIO | **Mirivue GNOME** — GTK4, libadwaita et GIO |
 | [**Installer Mirivue KDE →**](KDE.md) | [**Installer Mirivue GNOME →**](GNOME.md) |
 | [Code source et documentation](https://github.com/denamiel/Mirivue-kde) | [Code source et documentation](https://github.com/denamiel/Mirivue-gnome) |
 
@@ -29,7 +29,7 @@ Mirivue complète les outils du bureau : navigation simultanée, recherche, aper
 | --- | --- |
 | [![Mirivue GNOME, thème clair](captures/gnome-light.png)](captures/gnome-light.png) | [![Mirivue GNOME, thème sombre](captures/gnome-dark.png)](captures/gnome-dark.png) |
 
-Captures réelles des éditions stables KDE 1.2.1 et GNOME 1.0.8 sur Fedora 45, avec des fichiers de démonstration. Cliquez sur les images pour les agrandir. / Actual screenshots of the stable editions on Fedora 45, using demo files. Click to enlarge.
+Captures réelles des éditions stables KDE 1.2.1 et GNOME 1.0.8 sur Fedora 45, avec des fichiers de démonstration. Cliquez sur les images pour les agrandir. / Actual screenshots of KDE 1.2.1 and GNOME 1.0.8 on Fedora 45, using demo files. Click to enlarge.
 
 ## Distributions prises en charge
 
@@ -61,7 +61,7 @@ Mirivue is designed to complement the desktop's native tools: browse two locatio
 
 | KDE Plasma | GNOME |
 | --- | --- |
-| Qt, KDE and KIO | GTK4, libadwaita and GIO |
+| Qt, KDE and KIO — [stable 1.3.0](https://github.com/denamiel/Mirivue-kde/releases/tag/v1.3.0) | GTK4, libadwaita and GIO |
 | [Installation guide](KDE.md) | [Installation guide](GNOME.md) |
 | [Source and releases](https://github.com/denamiel/Mirivue-kde) | [Source and releases](https://github.com/denamiel/Mirivue-gnome) |
 
